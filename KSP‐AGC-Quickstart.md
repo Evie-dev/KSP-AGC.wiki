@@ -63,6 +63,11 @@ Launch the vessel and press the "1" key on your keyboard, this should bring up a
 
 <img width="210" alt="image" src="https://github.com/Evie-dev/KSP-AGC/assets/153245595/b0d12123-3475-47a6-b40b-51acd947fc4c">
 
+Alternatively you can click on the Apollo CSM Capsule and you should find this toggle:
+
+<img width="162" alt="image" src="https://github.com/Evie-dev/KSP-AGC/assets/153245595/689d123b-2ee8-499a-b9c5-97b74008dbf0">
+
+
 For the sake of this quick start, we will display the time since first boot up.
 
 to do this, press the VERB key on the GUI keyboard, then 16.  It should show "16" under the green "VERB" bar.  Next, press "NOUN" and 36.  Then you can press the "ENTR" key
